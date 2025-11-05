@@ -1,0 +1,39 @@
+{
+  "name": "whatsapp-crm-client",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "lint": "eslint 'src/**/*.{ts,tsx}'"
+  },
+  "dependencies": {
+    "@chakra-ui/icons": "^2.0.21",
+    "@chakra-ui/react": "^2.8.2",
+    "@emotion/react": "^11.13.1",
+    "@emotion/styled": "^11.13.0",
+    "@tanstack/react-query": "^5.45.0",
+    "axios": "^1.7.2",
+    "dayjs": "^1.11.11",
+    "framer-motion": "^11.3.31",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.23.1",
+    "zustand": "^4.5.4"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@typescript-eslint/eslint-plugin": "^7.8.0",
+    "@typescript-eslint/parser": "^7.8.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "eslint": "^8.57.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-react": "^7.34.2",
+    "eslint-plugin-react-hooks": "^4.6.2",
+    "typescript": "^5.4.2",
+    "vite": "^5.2.10"
+  }
+}
